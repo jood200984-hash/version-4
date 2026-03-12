@@ -1,0 +1,1045 @@
+body{
+
+font-family:"Cairo",sans-serif;
+margin:0;
+background:#e8f7ec;
+direction:rtl;
+
+}
+
+/* الهيدر */
+
+header{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#6fcf97;
+padding:15px;
+
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-size:26px;
+font-weight:bold;
+color:#0c0c0c;
+}
+
+.logo img{
+width:40px;
+height:40px;
+}
+
+/* القائمة */
+
+nav a{
+
+margin:10px;
+text-decoration:none;
+color:black;
+font-weight:bold;
+transition:0.3s;
+
+}
+
+nav a:hover{
+
+color:#1e7d3c;
+transform:scale(1.1);
+
+}
+
+.menu{
+
+display:none;
+font-size:24px;
+cursor:pointer;
+
+}
+
+/* القسم الرئيسي */
+
+.hero{
+text-align:center;
+padding:40px;
+}
+
+.hero-content{
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:20px;
+}
+
+.buttons{
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.buttons button{
+background:#379d55;
+color:white;
+border:none;
+padding:10px 15px;
+border-radius:8px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.buttons button:hover{
+background:#6aea88;
+transform:scale(1.05);
+}
+
+
+.hero-text{
+text-align: center;
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 10px;
+}
+
+
+.hero img{
+
+width:350px;
+border-radius:15px;
+transition:0.5s;
+
+}
+
+.hero img:hover{
+
+transform:scale(1.1);
+
+}
+
+/* البطاقات */
+
+.info{
+
+display:flex;
+justify-content:center;
+gap:30px;
+padding:40px;
+flex-wrap:wrap;
+
+}
+
+ .cards {
+  display: flex;
+  justify-content: center; /* يوسّطهم أفقياً */
+  align-items: center;     /* يوسّطهم عمودياً (لو فيه ارتفاع كافٍ) */
+  gap: 30px;               /* مسافة بين الصناديق */
+  margin-top: 50px;
+  flex-wrap: wrap;         /* في حال الشاشة صغيرة، ينزلوا تحت بعض */
+}
+
+.card {
+  background-color: white;
+  width: 250px;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  transition: transform 0.4s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.3);
+}
+
+.card img {
+  width: 200px;
+  height: 100px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-weight: bold;
+  font-size: 18px;
+  color: black;
+}
+
+/* قسم المساعدة */
+
+.help{
+
+background:#dff5e1;
+padding:40px;
+text-align:center;
+
+}
+
+button{
+
+padding:10px 20px;
+border:none;
+background:#4caf50;
+color:white;
+border-radius:10px;
+cursor:pointer;
+
+}
+
+button:hover{
+
+transform:scale(1.1);
+
+}
+
+/* الفوتر */
+
+footer{
+
+background:#6fcf97;
+padding:20px;
+text-align:center;
+
+}
+
+
+
+
+button {
+    padding: 10px 18px;
+    background: #379d55;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #6aea88;
+    color: #2c2b2b;
+}
+
+
+
+/* قسم من نحن */
+
+.about-section{
+
+text-align:center;
+padding:40px;
+
+}
+
+/* صورة الفندق */
+
+.about-img{
+
+width:350px;
+border-radius:20px;
+margin-top:20px;
+transition:0.5s;
+
+}
+
+/* حركة الصورة */
+
+.about-img:hover{
+
+transform:scale(1.05) rotate(2deg);
+
+}
+
+/* صندوق النص */
+
+.about-box{
+
+width:60%;
+margin:30px auto;
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+transition:0.4s;
+text-align: center;
+
+}
+
+/* حركة الصندوق */
+
+.about-box:hover{
+
+transform:translateY(-10px);
+
+}
+
+.image-container {
+  display: flex;       /* يضع الصورة والزر بجانب بعضهم */
+  flex-direction: column; /* يضع الزر تحت الصورة */
+  align-items: center; /* يوسّط الصورة والزر */
+  margin: 20px 0;
+  text-align: center;
+}
+
+.image-container img {
+  max-width: 100%;
+  height: auto;
+}
+
+.image-container button {
+  margin-top: 10px;
+  cursor: pointer;
+}
+/* الفوتر */
+
+.footer{
+
+background:#A2CB8B;
+color:rgb(32, 31, 31);
+text-align:center;
+padding:40px 20px;
+margin-top:60px;
+
+}
+
+.footer h3{
+
+font-size:24px;
+margin-bottom:10px;
+
+}
+
+.footer p{
+
+margin:10px 0;
+
+}
+
+.social{
+
+margin:20px 0;
+
+}
+
+.social a{
+
+color:white;
+margin:0 10px;
+text-decoration:none;
+font-size:18px;
+transition:0.3s;
+
+}
+
+/* حركة عند المرور */
+
+.social a:hover{
+
+color:#d4ffd4;
+transform:scale(1.2);
+
+}
+
+.contact-info{
+
+font-size:14px;
+margin-top:10px;
+
+}
+
+.copy{
+
+font-size:13px;
+margin-top:20px;
+opacity:0.8;
+
+}
+
+
+
+/* قسم الخدمات */
+
+.services{
+
+text-align:center;
+padding:40px;
+
+}
+
+.services h1{
+
+font-size:32px;
+margin-bottom:30px;
+
+}
+
+/* حاوية البوكسات */
+
+.services-container{
+
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+
+}
+
+/* تصميم البوكس */
+
+.service-box{
+
+width:260px;
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+transition:0.4s;
+
+}
+
+/* صورة الخدمة */
+
+.service-box img{
+
+width:100%;
+height:180px;
+object-fit:cover;
+
+}
+
+/* النص */
+
+.service-box h3{
+
+margin:15px 0;
+
+}
+
+.service-box p{
+
+padding:0 15px 20px;
+
+}
+
+/* الحركة عند المرور */
+
+.service-box:hover{
+
+transform:translateY(-10px) scale(1.05);
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+
+}
+
+.dropdown {
+  position: relative;
+  display: block;
+  margin: 20px auto;
+  text-align: center;
+  width: fit-content;
+  border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+/* Style the dropdown button */
+.dropbtn {
+  background-color: #4CAF50;
+  color: white;
+  padding: 16px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Dropdown content */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 200px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+}
+
+/* Links inside dropdown content */
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+/* Change color of dropdown links on hover */
+.dropdown-content a:hover {
+  background-color: #f1f1f1
+}
+
+/* Show the dropdown content on hover */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Change background color of dropdown button on hover */
+.dropdown:hover .dropbtn {
+  background-color: #3e8e41;
+}   
+
+
+
+
+/* MOBILE MENU */
+.menu-toggle {
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    nav {
+        display: none;
+        flex-direction: column;
+        background: #6bdf7d;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 200px;
+        padding: 15px;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+}
+
+
+
+/* قسم المعرض */
+.gallery-section{
+  padding:40px;
+  max-width:1200px;
+  margin:0 auto;
+  text-align:center;
+}
+
+.gallery-section h1{
+  text-align:center;
+  margin-bottom:50px;
+  font-size:36px;
+  color:#070707;
+}
+
+/* العنصر الفردي للمعرض */
+.gallery-item{
+  display:flex;
+  align-items:center;
+  gap:30px;
+  margin-bottom:50px;
+}
+
+/* لعكس الصور والنص */
+.gallery-item.reverse{
+  flex-direction:row-reverse;
+}
+
+/* الصورة */
+.gallery-item img{
+  width:50%;
+  border-radius:20px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.2);
+  transition:0.4s;
+}
+
+.gallery-item img:hover{
+  transform:scale(1.05) rotate(1deg);
+  box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* النص بجانب الصورة */
+.gallery-text{
+  width:50%;
+}
+
+.gallery-text h2{
+  font-size:28px;
+  margin-bottom:15px;
+  color:#333;
+}
+
+.gallery-text p{
+  font-size:18px;
+  line-height:1.6;
+  color:#555;
+}
+
+/* مصدر الصور */
+.source{
+  text-align:center;
+  font-size:14px;
+  margin-top:30px;
+  opacity:0.7;
+}
+
+
+
+.contact-section{
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  background: rgba(255,255,255,0.9);
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+  font-family: Arial, sans-serif;
+}
+
+.contact-section h2{
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.contact-section .form-group{
+  margin-bottom: 20px;
+}
+
+.contact-section label{
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #444;
+}
+
+.contact-section input,
+.contact-section textarea{
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.contact-section input:focus,
+.contact-section textarea:focus{
+  border-color: #379d55;
+  outline: none;
+  box-shadow: 0 0 5px rgba(255,140,66,0.4);
+}
+
+.contact-section button{
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #379d55;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-section button:hover{
+  background: #379d55;
+}
+
+
+
+
+
+/* منطقة المدونة */
+
+.blog{
+width:80%;
+margin:auto;
+padding:30px;
+display:grid;
+grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+/* كرت المقال */
+
+.post{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition: transform 0.4s, box-shadow 0.4s;
+animation: slideUp 1s;
+}
+
+/* حركة عند المرور */
+
+.post:hover{
+transform: translateY(-10px) scale(1.03);
+box-shadow:0 15px 25px rgba(0,0,0,0.2);
+}
+
+/* عنوان المقال */
+
+
+
+.post:hover h2{
+color:#0e0e0e;
+
+}
+
+
+
+/* انيميشن */
+
+@keyframes slideUp{
+from{
+transform: translateY(40px);
+opacity:0;
+}
+to{
+transform: translateY(0);
+opacity:1;
+}
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+}
+to{
+opacity:1;
+}
+}
+
+
+
+/* عنوان القسم */
+
+.section-title{
+text-align:center;
+margin:40px 0;
+color:#090909;
+font-size:28px;
+}
+
+/* صندوق النصائح */
+
+.tips-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+width:80%;
+margin:auto;
+}
+
+.tip{
+background:#fff;
+padding:20px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.4s;
+cursor:pointer;
+}
+
+/* حركة تفاعلية */
+
+.tip:hover{
+transform:rotate(2deg) scale(1.07);
+background:#379d55;
+color:white;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+
+
+
+/*زر الرجوع */
+.back-btn{
+text-align:center;
+margin-top:40px;
+}
+
+.back-btn button{
+padding:12px 30px;
+font-size:18px;
+border:none;
+border-radius:30px;
+background:#379d55;
+color:white;
+cursor:pointer;
+transition:0.3s;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* حركة عند المرور */
+.back-btn button:hover{
+background:#58c679;
+transform:scale(1.1);
+box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* حركة عند الضغط */
+.back-btn button:active{
+transform:scale(0.95);
+}
+
+
+
+/*زر تغيير الصورة*/
+.card button{
+
+margin-top:10px;
+padding:8px 15px;
+border:none;
+background:#379d55;
+color:white;
+border-radius:8px;
+cursor:pointer;
+transition:0.3s;
+
+}
+
+.card button:hover{
+
+background:#379d55;
+transform:scale(1.05);
+
+}
+
+.color-mode{
+
+filter: contrast(150%) brightness(110%) saturate(120%);
+
+}
+
+
+
+/* زر الاعدادات في شريط التنقل */
+
+.settings-dropdown{
+position:relative;
+display:inline-block;
+}
+
+.settings-btn{
+
+background:#4CAF50;
+color:white;
+border:none;
+padding:10px 15px;
+border-radius:8px;
+cursor:pointer;
+font-size:15px;
+transition:0.3s;
+
+}
+
+.settings-btn:hover{
+
+background:#2e7d32;
+
+}
+
+/* القائمة */
+
+.settings-menu{
+
+display:none;
+position:absolute;
+right:0;
+background:white;
+min-width:200px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+border-radius:10px;
+overflow:hidden;
+z-index:1000;
+
+}
+
+.settings-menu button{
+
+width:100%;
+padding:10px;
+border:none;
+background:white;
+cursor:pointer;
+text-align:right;
+transition:0.3s;
+
+}
+
+.settings-menu button:hover{
+
+background:#e8f5e9;
+
+}
+
+/* اظهار القائمة */
+
+.settings-dropdown:hover .settings-menu{
+
+display:block;
+
+}
+
+/* الوضع الليلي */
+
+.dark-mode{
+background:#121212;
+color:#e0e0e0;
+transition:0.4s;
+}
+
+/* الهيدر */
+
+.dark-mode header{
+background:#1f1f1f;
+box-shadow:0 2px 10px rgba(0,0,0,0.6);
+}
+
+/* الروابط */
+
+.dark-mode nav a{
+color:#e0e0e0;
+}
+
+.dark-mode nav a:hover{
+color:#7CFF7C;
+}
+
+/* البطاقات */
+
+.dark-mode .card{
+background:#1e1e1e;
+color:#e0e0e0;
+box-shadow:0 5px 20px rgba(0,0,0,0.5);
+}
+
+/* الفوتر */
+
+.dark-mode .footer{
+background:#1a1a1a;
+color:#ccc;
+}
+
+/* قائمة الاعدادات */
+
+.dark-mode .settings-menu{
+background:#2a2a2a;
+}
+
+.dark-mode .settings-menu button{
+background:#2a2a2a;
+color:#eee;
+}
+
+.dark-mode .settings-menu button:hover{
+background:#3a3a3a;
+}
+
+
+
+
+.lang{
+display:none;
+}
+
+/* اللغة الافتراضية */
+.lang.ar{
+display:block;
+}
+/* زر اللغة */
+
+.language-dropdown{
+position:relative;
+display:inline-block;
+margin-left:10px;
+}
+
+.lang-btn{
+
+background:#4CAF50;
+color:white;
+border:none;
+padding:10px 15px;
+border-radius:8px;
+cursor:pointer;
+font-size:15px;
+
+}
+
+.lang-btn:hover{
+background:#2e7d32;
+}
+
+/* القائمة */
+
+.language-menu{
+
+display:none;
+position:absolute;
+background:white;
+min-width:150px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+border-radius:10px;
+overflow:hidden;
+
+}
+
+.language-menu button{
+
+width:100%;
+padding:10px;
+border:none;
+background:white;
+cursor:pointer;
+text-align:right;
+
+}
+
+.language-menu button:hover{
+
+background:#e8f5e9;
+
+}
+
+/* اظهار القائمة */
+
+.language-dropdown:hover .language-menu{
+
+display:block;
+
+}
+
+
+.footer .map-container {
+  width: 100%;
+  max-width: 600px;
+  height: 300px;
+  margin: 20px auto;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.footer .map-container iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+
+.help-btn{
+  background-color:#ffb347;
+  border:none;
+  padding:8px 15px;
+  border-radius:6px;
+  cursor:pointer;
+  font-size:15px;
+}
+
+.help-btn:hover{
+  background-color:#ffa726;
+}

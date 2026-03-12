@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Loving Homes هو فندق مخصص لرعاية الكلاب يقدم الإقامة، اللعب، العناية اليومية والاهتمام الكامل بالحيوانات الأليفة.">
+<meta name="keywords" content="فندق كلاب, رعاية الكلاب, Dog Hotel, Loving Homes, Dog Care">
+
+<title data-ar="من نحن |Loving Homes" data-en="About |Loving Homes">من نحن - Loving Homes</title>
+
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+
+
+</head>
+
+<body style="background-color: rgb(155, 253, 155);">
+
+<header>
+
+<div class="logo">
+<img src="pets.png" alt="Loving Homes Logo">
+<span>Loving Homes</span>
+</div>
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+<nav id="navLinks">
+<a href="index.html" data-ar="الصفحة الرئيسية" data-en="Home">الصفحة الرئيسية</a>
+<a href="about.html" data-ar="من نحن" data-en="About">من نحن</a>
+<a href="services.html" data-ar="الخدمات" data-en="Services">الخدمات</a>
+<a href="gallery.html" data-ar="المعرض" data-en="Gallery">المعرض</a>
+<a href="contact.html" data-ar="تواصل معنا" data-en="Contact us">تواصل معنا</a>
+<a href="blog.html" data-ar="المدونة" data-en="Blog">المدونة</a>
+<div class="language-dropdown">
+
+<button class="lang-btn">🌐 Language</button>
+
+<div class="language-menu">
+
+<button onclick="setLanguage('ar')">🇸🇦 العربية</button>
+
+<button onclick="setLanguage('en')">🇬🇧 English</button>
+
+</div>
+
+</div>
+<div class="settings-dropdown">
+
+<button class="settings-btn" data-ar="الاعدادات" data-en="Settings">⚙️ الإعدادات</button>
+
+<div class="settings-menu">
+
+<button onclick="zoomText()" data-ar="تكبير النص 🔍" data-en="Enlarge text">🔍 تكبير النص</button>
+<button onclick="zoomOutText()" data-ar="تصغير النص 🔎" data-en="Reduce text">🔎 تصغير النص</button>
+<button onclick="zoomIn()" data-ar="تكبير الصفحة 🔎" data-en="Zoom In">🔎 Zoom In</button>
+<button onclick="zoomOut()" data-ar="تصغير الصفحة 🔍" data-en="Zoom Out">🔍 Zoom Out</button>
+
+
+
+</div>
+</div>
+
+</div>
+
+
+</nav>
+
+</header>
+
+
+<!-- قسم من نحن -->
+
+
+<section>
+<!-- صورة تعبر عن الفندق -->
+<div class="image-container">
+<h1 data-ar="من نحن" data-en="About Us">من نحن</h1>
+<img class="about-img" 
+     src="فندق للكلاب.jpg" 
+     alt="كلب في الفندق" 
+     data-ar="كلب في الفندق" 
+     data-en="Dog in the hotel">  <button onclick="changeColor(this)" data-ar="تعديل ألوان الصورة" data-en="Edit image colors">تعديل ألوان الصورة</button>
+</div>
+
+<!-- صندوق تعريف الشركة -->
+<div class="about-box">
+
+<h2 data-ar="فندق Loving Homes للكلاب" data-en="Loving Homes Hotel for Dogs">فندق Loving Homes للكلاب</h2>
+
+<p data-ar="يُعد Loving Homes فندقاً مخصصاً للعناية بالكلاب، حيث يوفر بيئة آمنة ومريحة تشعر الكلاب فيها وكأنها في منزلها الثاني. يهدف الفندق إلى تقديم أفضل خدمات الرعاية للحيوانات الأليفة عندما يكون أصحابها مسافرين أو غير قادرين على الاعتناء بها لفترة معينة. يعتمد الفندق على فريق من الموظفين المدربين الذين يمتلكون الخبرة في التعامل مع الكلاب بمختلف أنواعها وأحجامها، لضمان راحتها وسلامتها طوال فترة إقامتها.
+
+يوفر فندق Loving Homes أماكن إقامة مريحة للكلاب، حيث يتم تجهيز الغرف بمساحات مناسبة للنوم والراحة مع توفير تهوية جيدة ودرجة حرارة مناسبة. كما يمكن للكلاب الاستمتاع بمناطق لعب داخلية وخارجية تساعدها على الحركة والنشاط، بالإضافة إلى برامج ترفيهية يومية تعزز تفاعلها الاجتماعي مع الكلاب الأخرى تحت إشراف المختصين. وتعد هذه الأنشطة مهمة للحفاظ على صحة الكلب الجسدية والنفسية أثناء فترة إقامته في الفندق.
+
+كما يقدم الفندق خدمات غذائية متكاملة، حيث يتم توفير وجبات صحية ومتوازنة تناسب احتياجات كل كلب. ويمكن أيضاً اتباع النظام الغذائي الخاص بالكلب إذا كان صاحبه يفضل إحضار طعامه الخاص. ويحرص فريق العمل على مراقبة صحة الكلاب والتأكد من حصولها على الرعاية المناسبة طوال الوقت.
+
+إضافة إلى ذلك، يوفر Loving Homes خدمات إضافية مثل الاستحمام والعناية بنظافة الكلاب، وتقليم الأظافر وتنظيف الفرو، مما يساعد على الحفاظ على صحة ومظهر الكلب. كما يتيح الفندق متابعة حالة الكلب أثناء إقامته من خلال الصور أو التحديثات التي يتم إرسالها إلى أصحاب الحيوانات الأليفة لطمأنتهم على حيواناتهم.
+
+يؤمن فندق Loving Homes بأن الكلاب ليست مجرد حيوانات أليفة بل هي جزء من العائلة، لذلك يسعى إلى توفير بيئة مليئة بالاهتمام والحب، حيث يحصل كل كلب على الرعاية الفردية والاهتمام الذي يستحقه. وبهذا يوفر الفندق لأصحاب الكلاب راحة البال أثناء غيابهم، مع ضمان أن حيواناتهم الأليفة تعيش تجربة مريحة وممتعة." data-en="Loving Homes is a hotel dedicated to caring for dogs, providing a safe and comfortable environment where dogs feel as if they are in their second home. The hotel aims to offer the best care services for pets when their owners are traveling or unable to take care of them for a certain period. The hotel relies on a team of trained staff experienced in handling dogs of various breeds and sizes, ensuring their comfort and safety throughout their stay.
+
+Loving Homes offers comfortable accommodations for dogs, with rooms equipped with suitable spaces for sleeping and resting, as well as proper ventilation and temperature control. Dogs can also enjoy indoor and outdoor play areas that encourage movement and activity, along with daily entertainment programs that enhance their social interaction with other dogs under the supervision of specialists. These activities are essential for maintaining a dog’s physical and mental health during their stay at the hotel.
+
+The hotel also provides comprehensive nutritional services, offering healthy and balanced meals tailored to each dog’s needs. Owners can also provide their own preferred food if desired. The staff ensures that dogs’ health is constantly monitored and that they receive appropriate care at all times.
+
+Additionally, Loving Homes offers extra services such as bathing and grooming, nail trimming, and fur cleaning, which help maintain the dog’s health and appearance. The hotel also allows owners to follow their dog’s status during their stay through photos or updates, reassuring them about their pets’ well-being.
+
+Loving Homes believes that dogs are not just pets but part of the family, and thus strives to provide an environment filled with care and love. Every dog receives individual attention and care that they deserve. In this way, the hotel offers peace of mind to dog owners during their absence, while ensuring their pets enjoy a comfortable and enjoyable experience.">
+يُعد Loving Homes فندقاً مخصصاً للعناية بالكلاب، حيث يوفر بيئة آمنة ومريحة تشعر الكلاب فيها وكأنها في منزلها الثاني. يهدف الفندق إلى تقديم أفضل خدمات الرعاية للحيوانات الأليفة عندما يكون أصحابها مسافرين أو غير قادرين على الاعتناء بها لفترة معينة. يعتمد الفندق على فريق من الموظفين المدربين الذين يمتلكون الخبرة في التعامل مع الكلاب بمختلف أنواعها وأحجامها، لضمان راحتها وسلامتها طوال فترة إقامتها.
+
+يوفر فندق Loving Homes أماكن إقامة مريحة للكلاب، حيث يتم تجهيز الغرف بمساحات مناسبة للنوم والراحة مع توفير تهوية جيدة ودرجة حرارة مناسبة. كما يمكن للكلاب الاستمتاع بمناطق لعب داخلية وخارجية تساعدها على الحركة والنشاط، بالإضافة إلى برامج ترفيهية يومية تعزز تفاعلها الاجتماعي مع الكلاب الأخرى تحت إشراف المختصين. وتعد هذه الأنشطة مهمة للحفاظ على صحة الكلب الجسدية والنفسية أثناء فترة إقامته في الفندق.
+
+كما يقدم الفندق خدمات غذائية متكاملة، حيث يتم توفير وجبات صحية ومتوازنة تناسب احتياجات كل كلب. ويمكن أيضاً اتباع النظام الغذائي الخاص بالكلب إذا كان صاحبه يفضل إحضار طعامه الخاص. ويحرص فريق العمل على مراقبة صحة الكلاب والتأكد من حصولها على الرعاية المناسبة طوال الوقت.
+
+إضافة إلى ذلك، يوفر Loving Homes خدمات إضافية مثل الاستحمام والعناية بنظافة الكلاب، وتقليم الأظافر وتنظيف الفرو، مما يساعد على الحفاظ على صحة ومظهر الكلب. كما يتيح الفندق متابعة حالة الكلب أثناء إقامته من خلال الصور أو التحديثات التي يتم إرسالها إلى أصحاب الحيوانات الأليفة لطمأنتهم على حيواناتهم.
+
+يؤمن فندق Loving Homes بأن الكلاب ليست مجرد حيوانات أليفة بل هي جزء من العائلة، لذلك يسعى إلى توفير بيئة مليئة بالاهتمام والحب، حيث يحصل كل كلب على الرعاية الفردية والاهتمام الذي يستحقه. وبهذا يوفر الفندق لأصحاب الكلاب راحة البال أثناء غيابهم، مع ضمان أن حيواناتهم الأليفة تعيش تجربة مريحة وممتعة.
+</p>
+
+</div>
+
+
+</section>
+
+
+<!-- الفوتر -->
+
+<footer class="footer">
+
+<h3>🐶 Loving Homes</h3>
+
+<p data-ar="نحن في Loving Homes نهتم براحة وسعادة الكلاب
+ونقدم بيئة آمنة مليئة بالحب والرعاية." data-en="At Loving Homes, we care about the comfort and happiness of dogs
+We provide a safe environment full of love and care.">
+نحن في Loving Homes نهتم براحة وسعادة الكلاب
+ونقدم بيئة آمنة مليئة بالحب والرعاية.
+</p>
+
+<div class="social">
+
+
+
+
+</div>
+
+<p class="contact-info" data-ar="📍 هونج كونج | 📞 +852 1234 5678 | ✉ info@lovinghomes.com
+" data-en="📍 Hong Kong | 📞 +852 1234 5678 | ✉ info@lovinghomes.com">
+📍 هونج كونج | 📞 +852 1234 5678 | ✉ info@lovinghomes.com
+</p>
+
+<p class="copy" data-ar="© 2026 فندق كلب لوفينغ هومز  - جميع الحقوق محفوظة" data-en="© 2026 Loving Homes Dog Hotel - All rights reserved">
+© 2026 Loving Homes Dog Hotel - جميع الحقوق محفوظة
+</p>
+
+</footer>
+
+</body>
+</html>

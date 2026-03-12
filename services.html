@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Loving Homes هو فندق مخصص لرعاية الكلاب يقدم الإقامة، اللعب، العناية اليومية والاهتمام الكامل بالحيوانات الأليفة.">
+<meta name="keywords" content="فندق كلاب, رعاية الكلاب, Dog Hotel, Loving Homes, Dog Care">
+<title data-ar="الخدمات" data-en="Services">الخدمات</title>
+
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+
+
+</head>
+
+<body style="background-color: rgb(155, 253, 155);">
+<header>
+
+<div class="logo">
+<img src="pets.png" alt="Loving Homes Logo">
+<span>Loving Homes</span>
+</div>
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+<nav id="navLinks">
+<a href="index.html" data-ar="الصفحة الرئيسية" data-en="Home">الصفحة الرئيسية</a>
+<a href="about.html" data-ar="من نحن" data-en="About">من نحن</a>
+<a href="services.html" data-ar="الخدمات" data-en="Services">الخدمات</a>
+<a href="gallery.html" data-ar="المعرض" data-en="Gallery">المعرض</a>
+<a href="contact.html" data-ar="تواصل معنا" data-en="Contact us">تواصل معنا</a>
+<a href="blog.html" data-ar="المدونة" data-en="Blog">المدونة</a>
+<div class="language-dropdown">
+
+<button class="lang-btn">🌐 Language</button>
+
+<div class="language-menu">
+
+<button onclick="setLanguage('ar')">🇸🇦 العربية</button>
+
+<button onclick="setLanguage('en')">🇬🇧 English</button>
+
+</div>
+
+</div>
+<div class="settings-dropdown">
+
+<button class="settings-btn" data-ar="الاعدادات" data-en="Settings">⚙️ الإعدادات</button>
+
+<div class="settings-menu">
+
+<button onclick="zoomText()" data-ar="تكبير النص 🔍" data-en="Enlarge text">🔍 تكبير النص</button>
+<button onclick="zoomOutText()" data-ar="تصغير النص 🔎" data-en="Reduce text">🔎 تصغير النص</button>
+<button onclick="zoomIn()" data-ar="تكبير الصفحة 🔎" data-en="Zoom In">🔎 Zoom In</button>
+<button onclick="zoomOut()" data-ar="تصغير الصفحة 🔍" data-en="Zoom Out">🔍 Zoom Out</button>
+
+</div>
+</div>
+
+</div>
+</nav>
+
+</header>
+
+<section class="services">
+  
+<h1 data-ar="خدماتنا" data-en="Our Services">خدماتنا</h1>
+<div class="services-container">
+
+<div class="service-box">
+
+<img src="حلاقة.jpg" alt="صالة الحلاقة" data-ar="صالة الحلاقة" data-en="Grooming Salon">
+
+<h3 data-ar="صالة الحلاقة والمنتجع" data-en="Grooming & Spa">صالة الحلاقة والمنتجع</h3>
+
+<p data-ar="خدمة حلاقة وتنظيف احترافية للكلاب تجعل حيوانك الأليف نظيفاً ومريحاً." 
+   data-en="Professional grooming and cleaning services for dogs keep your pet clean and comfortable.">
+خدمة حلاقة وتنظيف احترافية للكلاب
+تجعل حيوانك الأليف نظيفاً ومريحاً.
+</p>
+<button onclick="changeColor(this)" data-ar="تعديل ألوان الصورة" data-en="Change Image Colors"> تعديل ألوان الصورة</button>
+
+</div>
+
+<div class="service-box">
+
+<img src="غرفة.jpg" alt="غرف للكلاب" data-ar="غرف للكلاب" data-en="Dog Rooms">
+
+<h3 data-ar="غرف مريحة" data-en="Comfortable Rooms">غرف مريحة</h3>
+
+<p data-ar="غرف مجهزة بتدفئة وتبريد تحت الأرضية مع بيئة مريحة وآمنة للكلاب." 
+   data-en="Rooms equipped with underfloor heating and cooling, providing a safe and comfortable environment for dogs.">
+غرف مجهزة بتدفئة وتبريد تحت الأرضية
+مع بيئة مريحة وآمنة للكلاب.
+</p>
+<button onclick="changeColor(this)" data-ar="تعديل ألوان الصورة" data-en="Change Image Colors"> تعديل ألوان الصورة</button>
+
+</div>
+
+<div class="service-box">
+
+<img src="لعب.jpg" alt="منطقة للعب" data-ar="منطقة للعب" data-en="Play Area">
+
+<h3 data-ar="مناطق لعب" data-en="Play Areas">مناطق لعب</h3>
+
+<p data-ar="مناطق لعب داخلية وخارجية تسمح للكلاب بالمرح والحركة." 
+   data-en="Indoor and outdoor play areas allow dogs to have fun and stay active.">
+مناطق لعب داخلية وخارجية
+تسمح للكلاب بالمرح والحركة.
+</p>
+  <button onclick="changeColor(this)" data-ar="تعديل ألوان الصورة" data-en="Edit image colors">تعديل ألوان الصورة</button>
+
+</div>
+
+
+
+<div class="service-box">
+
+<img src="مراقبة.jpeg" alt="مراقبة الكلاب" data-ar="مراقبة الكلاب" data-en="Watching dogs">
+
+<h3 data-ar="مراقبة الحيوانات" data-en="Animal control">مراقبة الحيوانات</h3>
+
+<p data-ar="متابعة ومراقبة مستمرة
+لضمان سلامة وراحة الحيوانات الأليفة." data-en="Continuous follow-up and monitoring
+To ensure the safety and comfort of pets.">
+متابعة ومراقبة مستمرة
+لضمان سلامة وراحة الحيوانات الأليفة.
+</p>
+  <button onclick="changeColor(this)" data-ar="تعديل ألوان الصورة" data-en="Edit image colors">تعديل ألوان الصورة</button>
+
+</div>
+
+
+<div class="service-box">
+
+<img src="تمشية.jpg" alt="تمشية الكلاب" data-ar="تمشية الكلاب" data-en="Walking dogs">
+
+<h3 data-ar="تمشية الكلاب" data-en="Walking dogs">تمشية الكلاب</h3>
+
+<p data-ar="تمشية يومية في الطبيعة
+للحفاظ على نشاط وصحة الكلاب." data-en="Daily walk in nature
+To keep dogs active and healthy.">
+تمشية يومية في الطبيعة
+للحفاظ على نشاط وصحة الكلاب.
+</p>
+  <button onclick="changeColor(this)" data-ar="تعديل ألوان الصورة" data-en="Edit image colors">تعديل ألوان الصورة</button>
+
+</div>
+
+
+<div class="service-box">
+
+<img src="رعاية.jpg" alt="رعاية الكلاب" data-ar="رعاية الكلاب" data-en="Dog care">
+
+<h3 data-ar="خدمات بيطرية" data-en="Veterinary services">خدمات بيطرية </h3>
+
+<p data-ar="خدمات بيطرية متوفرة
+على مدار 24 ساعة." data-en="Veterinary services are available
+24 hours a day.">
+خدمات بيطرية متوفرة
+على مدار 24 ساعة.
+</p>
+  <button onclick="changeColor(this)" data-ar="تعديل ألوان الصورة" data-en="Edit image colors">تعديل ألوان الصورة</button>
+
+</div>
+
+<div class="service-box">
+
+<img src="توصيل.jpg" alt="خدمة التوصيل" data-ar="خدمة التوصيل" data-en="Delivery service">
+
+<h3 data-ar="خدمة التوصيل" data-en="Delivery service">خدمة التوصيل</h3>
+
+<p data-ar="نوفر خدمة التوصيل لاستلام وتسليم كلبك من وإلى منزلك بكل سهولة" data-en="We provide a delivery service to receive and deliver your dog to and from your home with ease">
+نوفر خدمة التوصيل لاستلام وتسليم كلبك من وإلى منزلك بكل سهولة
+</p>
+  <button onclick="changeColor(this)" data-ar="تعديل ألوان الصورة" data-en="Edit image colors">تعديل ألوان الصورة</button>
+
+</div>
+
+</div>
+
+
+</section>
+
+
+<div class="dropdown">
+  <button id="myBtn" class="dropbtn">خدمة الكلاب</button>
+  <div id="myDropdown" class="dropdown-content">
+    <a href="اليوم.html" data-ar="اليوم" data-en="Today">اليوم</a>
+    <a href="الكلاسيكية.html" data-ar="الكلاسيكية" data-en="Classic">الكلاسيكية</a>
+    <a href="المميزة.html" data-ar="المميزة" data-en="Featured">المميزة</a>
+  </div>
+</div>
+
+
+
+<footer class="footer">
+
+<h3>🐶 Loving Homes</h3>
+
+<p data-ar="نحن في Loving Homes نهتم براحة وسعادة الكلاب
+ونقدم بيئة آمنة مليئة بالحب والرعاية." data-en="At Loving Homes, we care about the comfort and happiness of dogs
+We provide a safe environment full of love and care.">
+نحن في Loving Homes نهتم براحة وسعادة الكلاب
+ونقدم بيئة آمنة مليئة بالحب والرعاية.
+</p>
+
+<div class="social">
+
+
+
+
+</div>
+
+<p class="contact-info" data-ar="📍 هونج كونج | 📞 +852 1234 5678 | ✉ info@lovinghomes.com
+" data-en="📍 Hong Kong | 📞 +852 1234 5678 | ✉ info@lovinghomes.com">
+📍 هونج كونج | 📞 +852 1234 5678 | ✉ info@lovinghomes.com
+</p>
+
+<p class="copy" data-ar="© 2026 فندق كلب لوفينغ هومز  - جميع الحقوق محفوظة" data-en="© 2026 Loving Homes Dog Hotel - All rights reserved">
+© 2026 Loving Homes Dog Hotel - جميع الحقوق محفوظة
+</p>
+
+</footer>
+
+
+</body>
+</html>
